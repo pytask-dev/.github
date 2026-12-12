@@ -13,7 +13,7 @@ repos:
         ]
         files: (profile/README\.md)
 -   repo: https://github.com/crate-ci/typos
-    rev: v1.51.1
+    rev: v1.53.0
     hooks:
     -   id: typos
 -   repo: meta
