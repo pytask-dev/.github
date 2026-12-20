@@ -28,8 +28,6 @@ def policy(repo):
             {"context": "Build distribution 📦", "integration_id": 15368}
         )
     if repo == "cookiecutter-pytask-plugin":
-        # Preserve its unrestricted writer list and strict base-branch checks.
-        rules[:] = [r for r in rules if r["type"] != "update"]
         checks["strict_required_status_checks_policy"] = True
     return spec
 
