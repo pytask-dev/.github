@@ -24,7 +24,11 @@ required checks for both pull requests and merge groups.
 The test matrix reports **All tests passed**. Keep this job name stable when
 changing Python versions. Type checking and pre-commit.ci are separate checks.
 The parallel plugin also requires its distribution build. The plugin
-cookiecutter keeps strict status checks and has no separate update restriction.
+cookiecutter keeps strict status checks.
+
+Require pull requests and the merge queue to control updates to main. Leave
+**Restrict updates** disabled so eligible pull requests can enter the queue
+without an administrator bypass.
 
 The queue uses squash merges and requires every entry to pass. Administrators
 can bypass the ruleset. A bypass skips all its requirements, so inspect the
