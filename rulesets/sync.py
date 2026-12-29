@@ -12,6 +12,7 @@ REPOS = (
     "pytask-parallel",
     "pytask-r",
     "pytask-stata",
+    "latex-dependency-scanner",
     "cookiecutter-pytask-plugin",
     "cookiecutter-pytask-project",
 )

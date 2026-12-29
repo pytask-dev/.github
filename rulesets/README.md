@@ -1,6 +1,6 @@
 # Main branch rulesets
 
-`main.json` defines the **Protect main** branch ruleset for the eight repositories
+`main.json` defines the **Protect main** branch ruleset for the nine repositories
 listed in `sync.py`. The script uses the authenticated GitHub CLI. Check the
 current policy from the repository root with
 
