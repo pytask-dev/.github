@@ -3,7 +3,7 @@ ci:
 
 repos:
 -   repo: https://github.com/executablebooks/mdformat
-    rev: 1.0.0
+    rev: 2d496dbc18e31b83a1596685347ffe0b6041daf0  # frozen: 1.0.0
     hooks:
     -   id: mdformat
         additional_dependencies: [
@@ -13,9 +13,13 @@ repos:
         ]
         files: (profile/README\.md)
 -   repo: https://github.com/crate-ci/typos
-    rev: v1.53.0
+    rev: 8b391c196c2711a727fc315f8746b2257df46920  # frozen: v1.53.0
     hooks:
     -   id: typos
+-   repo: https://github.com/zizmorcore/zizmor-pre-commit
+    rev: c7d31dc612dffdd4d3b2f2b88b9660d3ab057ee8  # frozen: v1.33.1
+    hooks:
+    -   id: zizmor
 -   repo: meta
     hooks:
     -   id: check-hooks-apply
