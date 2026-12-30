@@ -34,6 +34,8 @@ Intentional exceptions:
   and `zizmor` only.
 - `misc` has no workflows or pre-commit configuration.
 - `pytask` excludes its intentional `eval()` usages from `python-no-eval`.
+- `pytask-workspace` keeps `uv-lock` locally but skips it in pre-commit.ci because
+  its workspace members are git submodules.
 - Cookiecutter templates must keep shared hook revisions in sync with their root
   repository's `.pre-commit-config.yaml`; template-specific hooks are allowed.
   Jinja-templated `pyproject.toml` files are excluded from formatting and typos
