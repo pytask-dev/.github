@@ -19,7 +19,7 @@ Additional hooks are optional depending on the repository:
 
 - `pre-commit/pygrep-hooks` where it does not conflict with intentional patterns
   such as `eval()`
-- `dosisod/refurb` and `econchick/interrogate` for code quality and docstring coverage
+- `econchick/interrogate` and other project-specific quality hooks
 - `astral-sh/uv-pre-commit` (`uv-lock`) where `uv.lock` is committed
 - `executablebooks/mdformat` and local hooks for documentation
 - `kynan/nbstripout` for notebooks
